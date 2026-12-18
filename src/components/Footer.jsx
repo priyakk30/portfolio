@@ -33,7 +33,7 @@ function Footer() {
 
       <p className="copyright">
         © {new Date().getFullYear()} MyPortfolio. Made with{" "}
-        <FaHeart className="heart-icon" /> by Your Name.
+        <FaHeart className="heart-icon" /> by Kavi.
       </p>
 
     </footer>
